@@ -12,7 +12,7 @@ The third group is a number, which identifies the nth iteration of subtype. ANSY
 The fourth and optional group represents updates or parts to the system. Lowercase letters show updates to the system, while uppercase letters show parts of a larger system.
 
 ***
-The below is a Work in Progress. New items will always be added
+The below is a Work in Progress. New items will always be added.
 # ANSY Antennasystem
 The prefix ANSY shall be used when identifying a radio system.
 ## First Identifier
